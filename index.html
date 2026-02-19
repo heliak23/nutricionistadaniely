@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dany Nutricionista | Saúde e Equilíbrio</title>
+    <meta name="description"
+        content="Nutrição funcional e personalizada para transformar sua saúde de dentro para fora.">
+
+    <!-- Google Fonts: Outfit and Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header class="main-header">
+        <nav class="nav-container-centered">
+            <div class="nav-left">
+                <a href="#home">Home</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+
+            <div class="logo-wrapper">
+                <a href="#home" class="logo-script">
+                    Daniely Freitas
+                    <span class="logo-subtitle">nutricionista</span>
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="reveal-text">Consultas e</span><br>
+                    <span class="reveal-text">Acompanhamento</span>
+                </h1>
+                <p class="hero-subtitle reveal-text-delay">
+                    Comece hoje a mudar a sua alimentação.<br>
+                    Individualizado e ajustado às suas necessidades.
+                </p>
+                <div class="hero-cta reveal-text-delay-2">
+                    <a href="#contato" class="btn-primary">Começar Minha Jornada</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <canvas id="hero-canvas"></canvas>
+                <div class="loading-overlay">
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section id="sobre" class="section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image" data-scroll>
+                        <div class="image-wrapper">
+                            <img src="imagens/dany.png" alt="Daniely Freitas Rocha">
+                            <div class="image-accent"></div>
+                        </div>
+                    </div>
+                    <div class="about-text" data-scroll>
+                        <span class="section-subtitle">Sobre Mim</span>
+                        <h2>Permita-me apresentar-me</h2>
+                        <div class="bio-content">
+                            <p>O meu nome é <strong>Daniely Freitas Rocha</strong>, tenho 36 anos, sou casada e
+                                profundamente apaixonada pela minha profissão. A fé em Deus é um dos alicerces da minha
+                                vida, assim como a saúde, que considero um pilar fundamental e inegociável. Acredito que
+                                o sucesso em qualquer área começa pelo cuidado com a nossa base — e a saúde é, sem
+                                dúvida, essa base.</p>
+
+                            <p>O meu interesse pela Nutrição não surgiu na infância nem na adolescência. Sempre tive
+                                grande vocação para ajudar pessoas, mas o meu primeiro ingresso no ensino superior foi
+                                no curso de Matemática, com o objetivo de me tornar professora. No entanto, não me
+                                identifiquei com a área. Apesar de ter sido uma decisão difícil, optei por redirecionar
+                                o meu percurso profissional — uma escolha que hoje reconheço como essencial para o meu
+                                crescimento. Acredito que nada acontece por acaso.</p>
+
+                            <p>Curiosamente, a minha mãe dizia com frequência: <em>“Gostava tanto de ter uma filha
+                                    nutricionista!”</em>, mas, na época, eu não dava muita atenção. Ainda assim, sempre
+                                tive o hábito e o interesse de ler rótulos alimentares e procurar compreender melhor os
+                                alimentos. Quando me candidatei novamente ao ensino superior, no ano seguinte,
+                                questionei-me: “Porque não seguir o caminho da Nutrição?” Procurava uma área ligada à
+                                saúde, embora ainda não tivesse plena convicção. Foi então que iniciei um caminho que
+                                viria a transformar a minha vida profissional e pessoal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (Features) -->
+        <section id="servicos" class="features section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <h2 data-scroll>Como Posso Te Ajudar</h2>
+                    <p data-scroll>Planos pensados para cada objetivo e momento de vida.</p>
+                </div>
+                <div class="grid-3-col">
+                    <div class="feature-card" data-scroll>
+                        <h3>Emagrecimento</h3>
+                        <p>Estratégias metabólicas eficientes para perda de peso saudável e definitiva, sem efeito
+                            sanfona.</p>
+                    </div>
+                    <div class="feature-card" data-scroll>
+                        <h3>Nutrição Esportiva</h3>
+                        <p>Aumente sua performance, ganhe massa muscular e melhore sua recuperação com a dieta certa.
+                        </p>
+                    </div>
+                    <div class="feature-card" data-scroll>
+                        <h3>Reeducação Alimentar</h3>
+                        <p>Aprenda a fazer escolhas inteligentes e conquiste autonomia para manter uma vida saudável
+                            para sempre.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="contato" class="cta-section section-padding">
+            <div class="container center">
+                <h2 data-scroll>Pronto para mudar sua vida?</h2>
+                <p data-scroll>Dê o primeiro passo em direção à saúde que você merece. Agende sua avaliação agora mesmo.
+                </p>
+                <a href="https://wa.me/5516994631218" target="_blank" class="btn-primary btn-large" data-scroll>Agendar
+                    via
+                    WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Daniely Freitas Rocha Nutricionista</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/daniely_freitas.f/" target="_blank">Instagram</a>
+                    <a href="https://wa.me/5516994631218" target="_blank">WhatsApp</a>
+                    <a href="mailto:danydanielyfreitas@hotmail.com">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
